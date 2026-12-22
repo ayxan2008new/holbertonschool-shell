@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -l | grep -v ' \.$' | grep -v ' \.\.$'
+ls -la
