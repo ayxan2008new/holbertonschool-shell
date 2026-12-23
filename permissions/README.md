@@ -6,3 +6,13 @@
 - `4-empty`: creates an empty file called `hello`
 - `5-execute`: adds execute permission to the owner of the file `hello`
 - `6-multiple_permissions`: adds execute permission to the owner and the group owner, and read permission to other users, to the file `hello`
+- `7-everybody`: adds execute permission to the owner, the group owner and the other users, to the file `hello`
+- `8-James_Bond`: gives no permission to the owner and the group, and all permissions to other users, for the file `hello`
+- `9-John_Doe`: sets the mode of the file `hello` to `-rwxr-x-wx`
+- `10-mirror_permissions`: sets the mode of the file `hello` the same as the mode of `olleh`
+- `11-directories_permissions`: adds execute permission to all subdirectories of the current directory for everyone, without changing regular files
+- `12-directory_permissions`: creates a directory called `my_dir` with permissions 751
+- `13-change_group`: changes the group owner of the file `hello` to `school`
+- `14-change_owner_and_group`: changes the owner to `vincent` and the group owner to `staff` for all files and directories in the working directory
+- `15-symbolic_link_permissions`: changes the owner and the group owner of the symbolic link `_hello` to `vincent` and `staff`
+- `16-if_only`: changes the owner of the file `hello` to `vincent` only if it is owned by `guillaume`
